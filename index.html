@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/index.css">
+</head>
+<body>
+    <h1>DOM Manipulation / Events</h1>
+
+    
+
+    <div class="form">
+        <h2>Converter App</h2>
+
+        
+
+        <div>
+            <select name="currency" id="currency">
+                <option value="naira">Naira</option>
+                <option value="dollar">Dollar</option>
+                <option value="pounds">Pounds</option>
+                <option value="euro">Euros</option>
+            </select>
+            <input type="number" name="naira" id="naira" placeholder="Select Currency to Converter">
+        </div>
+
+        <div>
+            <select name="exchange" id="exchange">
+                <option value="naira">Naira</option>
+                <option value="dollar">Dollar</option>
+                <option value="pounds">Pounds</option>
+                <option value="euros">Euros</option>
+            </select>
+            <input type="text" name="dollar" id="dollar" placeholder="Select Currency to Convert To" disabled>
+            <p class="error"></p>
+        </div>
+
+        <div>
+            <button id="convert">Convert</button>
+        </div>
+    </div>
+    <script src="./js/script.js"></script>
+</body>
+</html>

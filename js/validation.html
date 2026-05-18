@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Validation</title>
+    <link rel="stylesheet" href="./validation.css">
+</head>
+<body>
+    <form>
+        <div class="userform">
+            <h1 class="form">FORM VALIDATION</h1>
+
+            <div class="validation">
+                <h2 class="h2">User Form</h2>
+            <div>
+                <label for="fullname">Full Name</label>
+                <input type="text" name="fullname" id="fullname" placeholder="Full Name">
+                <p class="error" id="nameErr"></p>
+            </div>
+            <div class="email">
+                <label for="email">Email</label>
+                <input type="email" name="email" id="email" placeholder="email">
+                <p class="error" id="emailErr"></p>
+            </div>
+            <div class="contact">
+                <label for="phone">phone</label>
+                <input type="number" name="phone" id="phone" placeholder="phone">
+                <p class="error" id="phoneErr"></p>
+            </div>
+            <div class="dob">
+                <label for="dob">Date of Birth:</label>
+                <input type="date" name="dob" id="dob" min="2000-01-01" max="2027-01-01">
+                <p class="error" id="dobErr"></p>
+            </div>
+            <div class="password">
+                <label for="password">Password</label>
+                <input type="text" name="password" id="password" placeholder="password">
+                <p class="error" id="pwdErr"></p>
+            </div>
+            <div>
+                <button>submit</button>
+            </div>
+        </div>
+            </div>
+            
+    </form>
+    <script src="./responsiveMenu.js"></script>
+</body>
+</html>

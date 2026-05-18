@@ -1,0 +1,52 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+.form{
+    color: rgb(111, 111, 172);
+    text-align: center;
+}
+
+.h2{
+    color: rgb(219, 26, 26);
+}
+
+.validation{
+    padding: 10px;
+    width: 400px;
+    box-shadow: 10px 20px 50px #adadad;
+    text-align: center;
+    margin: 50px auto;
+    border-radius: 20px;
+}
+
+.validation > div{
+    margin: 7px;
+    padding: 7px;
+    text-align: center;
+}
+
+.validation input, .validation button{
+    padding: 15px;
+    width: 70%;
+    border-radius: 10px;
+    border: 1px solid #adadad;
+}
+
+.validation button{
+    background: rgb(2, 2, 119);
+    color: #fff;
+    cursor: pointer;
+    border: none;
+}
+
+.validation button:hover{
+    background: #4a96ee;
+}
+.error{
+    color: red;
+}
+
